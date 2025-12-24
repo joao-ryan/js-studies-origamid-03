@@ -1,0 +1,76 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background: #f4f4f4;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.btn-abrir {
+    padding: 10px 30px;
+    font-size: 1.2rem;
+    background: #7828fa;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+/* Container Fundo Escuro */
+.modal-container {
+    height: 100vh;
+    width: 100%;
+    background: rgba(0,0,0,0.5);
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 2000;
+    display: none; /* Começa escondido */
+    justify-content: center;
+    align-items: center;
+}
+
+/* Classe Ativa para Javascript adicionar */
+.modal-container.ativo {
+    display: flex;
+}
+
+/* O Modal Branco */
+.modal {
+    background: white;
+    padding: 40px;
+    border-radius: 5px;
+    position: relative;
+    min-width: 300px;
+    animation: modalEntrada 0.3s forwards;
+}
+
+@keyframes modalEntrada {
+    from {
+        opacity: 0;
+        transform: translate3d(0, -30px, 0);
+    }
+    to {
+        opacity: 1;
+        transform: translate3d(0, 0, 0);
+    }
+}
+
+.fechar {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    background: #e73434;
+    color: white;
+    border: none;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    cursor: pointer;
+}

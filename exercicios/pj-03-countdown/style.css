@@ -1,0 +1,54 @@
+body {
+  background: #000;
+  color: #fff;
+  font-family: 'Poppins', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background-image: linear-gradient(to right, #434343 0%, black 100%);
+}
+
+.container {
+  text-align: center;
+}
+
+h1 {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+}
+
+.bloco {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 2rem;
+  border-radius: 10px;
+  min-width: 100px;
+  backdrop-filter: blur(5px);
+}
+
+.bloco span {
+  font-size: 3rem;
+  font-weight: bold;
+  display: block;
+}
+
+.bloco p {
+  margin: 0;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+@media (max-width: 600px) {
+  .countdown {
+    flex-wrap: wrap;
+    gap: 1rem;
+  }
+}

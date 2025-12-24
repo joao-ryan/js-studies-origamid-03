@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto: Modal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <button data-modal="abrir" class="btn-abrir">Abrir Modal</button>
+
+    <!-- Container do Modal -->
+    <section class="modal-container" data-modal="container">
+        <div class="modal">
+            <button data-modal="fechar" class="fechar">X</button>
+            <h1>Bem Vindo!</h1>
+            <p>Este é um modal simples feito com JavaScript Vanilla.</p>
+            <p>Clique no X ou fora da caixa para fechar.</p>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
